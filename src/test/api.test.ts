@@ -14,7 +14,7 @@ const localStorageMock = {
 global.localStorage = localStorageMock;
 
 // Import after mocks
-import { recipeApi, favoriteApi, authApi, getCurrentUser, isLoggedIn, logout } from '../services/api';
+import { recipeApi, favoriteApi, authApi, uploadApi, getCurrentUser, isLoggedIn, logout } from '../services/api';
 
 describe('API Service', () => {
   beforeEach(() => {
